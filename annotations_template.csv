@@ -1,0 +1,3 @@
+report_id,passage_id,text,evidence_span,technique_id,confidence,split
+r001,p001,"The actors sent emails with malicious Word attachments.","sent emails with malicious Word attachments",T1566.001,explicit,train
+r001,p002,"The report also describes the weather.","",none,explicit,train
